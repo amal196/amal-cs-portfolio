@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/animatedcounter.tsx","./src/components/heroprism.tsx","./src/components/modals.tsx","./src/components/projectactions.tsx","./src/components/projectvisuals.tsx","./src/components/revealsection.tsx","./src/components/tiltcard.tsx","./src/data/portfolio.ts"],"version":"5.9.3"}
